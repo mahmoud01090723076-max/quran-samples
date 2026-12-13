@@ -7,3 +7,4 @@
 
 الملفان mp3 128 kbps، مدة كل واحد ٥:٠٠.
 - `youssef-maaty_taha_first5min_2016.mp3` — يوسف معاطي (إصدار ٢٠١٦ / way2quran)
+- `naji-amer_taha_first5min.mp3` — ناجي عامر (طه، أول ٥ دقايق)
